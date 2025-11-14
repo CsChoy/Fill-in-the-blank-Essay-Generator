@@ -1,0 +1,5 @@
+{
+  "name": "Fill-in-the-Blank Essay Generator",
+  "description": "An educational tool for teachers to generate fill-in-the-blank essays for third-grade students, complete with illustrations and vocabulary focus. Supports multiple languages and exporting to DOCX.",
+  "requestFramePermissions": []
+}
